@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-10-30T23:55:37Z",
-      "live": true,
-      "title": "Brand New Horror For All Hallows Eve",
-      "game": "Scotophobia",
-      "facebook": "posted",
-      "instagram": "posted"
-    },
-    {
       "at": "2026-11-22T02:14:44Z",
       "live": false
     },
@@ -142,6 +134,10 @@
     },
     {
       "at": "2026-12-04T06:50:21Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-04T16:55:49Z",
       "live": false
     }
   ],
