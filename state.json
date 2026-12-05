@@ -1,10 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-22T02:14:44Z",
-      "live": false
-    },
-    {
       "at": "2026-11-22T02:51:06Z",
       "live": true,
       "title": "**DROPS** GTA VI Road to Affiliate JOIN",
@@ -139,10 +135,18 @@
     {
       "at": "2026-12-04T16:55:49Z",
       "live": false
+    },
+    {
+      "at": "2026-12-05T00:53:45Z",
+      "live": true,
+      "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
+      "game": "Grand Theft Auto VI",
+      "facebook": "posted",
+      "instagram": "posted"
     }
   ],
-  "stream_id": "322664046939",
-  "announced_at": "2026-11-29T23:29:45.657390+00:00",
-  "facebook": "skipped",
-  "instagram": "skipped"
+  "stream_id": "322558421209",
+  "announced_at": "2026-12-05T00:53:29.110040+00:00",
+  "facebook": "1110343218827684_122120162996344726",
+  "instagram": "18185859244437841"
 }
