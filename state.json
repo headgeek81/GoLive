@@ -1,10 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-22T20:42:21Z",
-      "live": false
-    },
-    {
       "at": "2026-11-23T00:00:53Z",
       "live": true,
       "title": "**DROPS** GTA VI Road to Affiliate JOIN",
@@ -138,6 +134,10 @@
     },
     {
       "at": "2026-12-05T20:22:46Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-06T03:11:46Z",
       "live": false
     }
   ],
