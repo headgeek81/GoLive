@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-23T00:00:53Z",
-      "live": true,
-      "title": "**DROPS** GTA VI Road to Affiliate JOIN",
-      "game": "Grand Theft Auto VI",
-      "facebook": "posted",
-      "instagram": "posted"
-    },
-    {
       "at": "2026-11-23T14:29:51Z",
       "live": false
     },
@@ -138,6 +130,10 @@
     },
     {
       "at": "2026-12-06T03:11:46Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-06T13:19:56Z",
       "live": false
     }
   ],
