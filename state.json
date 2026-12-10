@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-27T01:42:23Z",
-      "live": true,
-      "title": "Early Black Friday Shopping with Lucia DROPS",
-      "game": "Grand Theft Auto VI",
-      "facebook": "posted",
-      "instagram": "posted"
-    },
-    {
       "at": "2026-11-27T10:46:54Z",
       "live": false
     },
@@ -138,6 +130,10 @@
     },
     {
       "at": "2026-12-09T20:43:45Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-10T10:21:07Z",
       "live": false
     }
   ],
