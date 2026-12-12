@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-27T21:08:32Z",
-      "live": false
-    },
-    {
-      "at": "2026-11-28T03:52:35Z",
-      "live": false
-    },
-    {
       "at": "2026-11-28T12:54:43Z",
       "live": false
     },
@@ -135,10 +127,22 @@
     {
       "at": "2026-12-11T05:48:29Z",
       "live": false
+    },
+    {
+      "at": "2026-12-11T23:18:59Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-12T00:05:23Z",
+      "live": true,
+      "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
+      "game": "Grand Theft Auto VI",
+      "facebook": "posted",
+      "instagram": "posted"
     }
   ],
-  "stream_id": "322596769625",
-  "announced_at": "2026-12-07T00:06:41.241734+00:00",
-  "facebook": "1110343218827684_122120268932344726",
-  "instagram": "18108873737635810"
+  "stream_id": "322664477529",
+  "announced_at": "2026-12-12T00:05:05.684682+00:00",
+  "facebook": "1110343218827684_122120583662344726",
+  "instagram": "18019954937992201"
 }
