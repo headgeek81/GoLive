@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-11-30T02:06:16Z",
-      "live": true,
-      "title": "Back to Vice City WE OUT HERE",
-      "game": "Grand Theft Auto VI",
-      "facebook": "skipped",
-      "instagram": "skipped"
-    },
-    {
       "at": "2026-11-30T03:26:36Z",
       "live": false
     },
@@ -138,6 +130,10 @@
     },
     {
       "at": "2026-12-14T13:55:53Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-15T11:23:06Z",
       "live": false
     }
   ],
