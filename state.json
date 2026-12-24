@@ -1,10 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-12-11T23:18:59Z",
-      "live": false
-    },
-    {
       "at": "2026-12-12T00:05:23Z",
       "live": true,
       "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
@@ -134,6 +130,10 @@
     },
     {
       "at": "2026-12-24T00:42:00Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-24T08:44:56Z",
       "live": false
     }
   ],
