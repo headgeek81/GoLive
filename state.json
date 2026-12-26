@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-12-13T23:58:05Z",
-      "live": true,
-      "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
-      "game": "Grand Theft Auto VI",
-      "facebook": "posted",
-      "instagram": "posted"
-    },
-    {
       "at": "2026-12-14T13:55:53Z",
       "live": false
     },
@@ -130,6 +122,10 @@
     },
     {
       "at": "2026-12-26T01:30:41Z",
+      "live": false
+    },
+    {
+      "at": "2026-12-26T07:15:20Z",
       "live": false
     }
   ],
