@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-12-22T00:29:04Z",
-      "live": true,
-      "title": "Break from VICE CITY Modern Warfare 4 JOIN JOIN",
-      "game": "Call of Duty: Modern Warfare 4",
-      "facebook": "posted",
-      "instagram": "posted"
-    },
-    {
       "at": "2026-12-22T06:37:13Z",
       "live": false
     },
@@ -131,6 +123,10 @@
       "game": "THE JUSOU",
       "facebook": "posted",
       "instagram": "posted"
+    },
+    {
+      "at": "2027-01-02T05:56:50Z",
+      "live": false
     }
   ],
   "stream_id": "323009400410",
