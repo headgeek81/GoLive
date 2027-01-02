@@ -1,14 +1,6 @@
 {
   "checks": [
     {
-      "at": "2026-12-21T15:46:18Z",
-      "live": false
-    },
-    {
-      "at": "2026-12-21T22:58:39Z",
-      "live": false
-    },
-    {
       "at": "2026-12-22T00:29:04Z",
       "live": true,
       "title": "Break from VICE CITY Modern Warfare 4 JOIN JOIN",
@@ -127,10 +119,22 @@
     {
       "at": "2027-01-01T16:36:29Z",
       "live": false
+    },
+    {
+      "at": "2027-01-01T23:30:30Z",
+      "live": false
+    },
+    {
+      "at": "2027-01-02T00:14:47Z",
+      "live": true,
+      "title": "Scary Time Chat Random HORROR game",
+      "game": "THE JUSOU",
+      "facebook": "posted",
+      "instagram": "posted"
     }
   ],
-  "stream_id": "322947330650",
-  "announced_at": "2026-12-29T00:11:01.037375+00:00",
-  "facebook": "1110343218827684_122121523496344726",
-  "instagram": "17922788739262798"
+  "stream_id": "323009400410",
+  "announced_at": "2027-01-02T00:14:33.928318+00:00",
+  "facebook": "1110343218827684_122121726842344726",
+  "instagram": "18124005100993167"
 }
